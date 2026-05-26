@@ -29,17 +29,17 @@ const ProjectCard = ({
           </div>
           <div className="project-links">
             {githubUrl ? (
-              <a href={githubUrl} target="_blank" rel="noopener noreferrer">
+              <a className="project-link project-link-code" href={githubUrl} target="_blank" rel="noopener noreferrer">
                 {githubLabel}
               </a>
             ) : null}
             {repoLinks.map((link) => (
-              <a key={link.href} href={link.href} target="_blank" rel="noopener noreferrer">
+              <a className="project-link project-link-code" key={link.href} href={link.href} target="_blank" rel="noopener noreferrer">
                 {link.label}
               </a>
             ))}
             {demoUrl ? (
-              <a href={demoUrl} target="_blank" rel="noopener noreferrer">
+              <a className="project-link project-link-demo" href={demoUrl} target="_blank" rel="noopener noreferrer">
                 {demoLabel}
               </a>
             ) : (
