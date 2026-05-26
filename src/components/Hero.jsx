@@ -92,10 +92,10 @@ const Hero = () => {
           <span className="hero-status-dot hero-status-dot-off" aria-hidden="true"></span>
           <div>
             <span className="hero-status-label">Comfort Zone</span>
-            <strong>Disabled manually</strong>
-            <span className="hero-status-meta">STATUS: OFFLINE</span>
-            <span className="hero-status-message hero-status-message-default">Stability sacrificed for progress.</span>
-            <span className="hero-status-message hero-status-message-hover">Growth starts where comfort ends.</span>
+            <strong>Removed from production</strong>
+            <span className="hero-status-meta">STATUS: 404</span>
+            <span className="hero-status-message hero-status-message-default">No fallback configured.</span>
+            <span className="hero-status-message hero-status-message-hover">Learning in progress.</span>
           </div>
         </div>
 
