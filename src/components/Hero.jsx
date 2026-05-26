@@ -69,7 +69,7 @@ const Hero = () => {
     <section className="hero">
       <p className="hero-kicker">Samuel Soumi - Fullstack Developer Student</p>
 
-      <h1>Building practical web applications with React, Node.js and MongoDB.</h1>
+      <h1>Building fullstack web applications with thoughtful interfaces and reliable backend APIs.</h1>
 
       <p className="hero-lead">
         I am looking for a LIA placement or junior developer role where I can contribute
