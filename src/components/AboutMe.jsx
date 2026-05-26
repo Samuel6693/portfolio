@@ -22,9 +22,10 @@ const AboutMe = () => {
           </p>
 
           <p>
-            I&apos;m currently looking for LIA or junior developer opportunities
-            where I can keep growing, contribute to real products, and learn
-            from experienced developers.
+            I enjoy turning ideas into structured, user-friendly applications
+            and improving them through feedback, testing, and iteration. My
+            goal is to keep developing through practical work in a
+            collaborative team.
           </p>
         </div>
 
