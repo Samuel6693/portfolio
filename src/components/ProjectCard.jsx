@@ -72,7 +72,7 @@ const ProjectCard = ({
           className="show-more-button"
           onClick={() => setIsExpanded(!isExpanded)}
         >
-          {isExpanded ? 'Show Less' : 'Show More'}
+          {isExpanded ? 'Read Less' : 'Read More'}
         </button>
 
         <div className="project-tech">

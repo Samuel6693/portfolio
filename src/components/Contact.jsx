@@ -33,10 +33,10 @@ const Contact = () => {
     <footer id="contact" className="contact footer">
       <div className="section-heading">
         <p className="section-kicker footer-kicker">Contact</p>
-        <h2>Open to LIA and junior fullstack developer roles.</h2>
+        <h2>Let&apos;s connect.</h2>
         <p>
-          I&apos;m looking for a team where I can contribute to real products,
-          learn from experienced developers, and keep growing through practical work.
+          Interested in discussing a LIA placement, junior role, or
+          collaboration? Feel free to reach out.
         </p>
       </div>
       <ul className="contact-list">

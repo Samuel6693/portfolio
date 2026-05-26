@@ -9,22 +9,25 @@ const AboutMe = () => {
       <div className="about-grid">
         <div>
           <p>
-            I&apos;m a Fullstack Web Development student at Nackademin with
-            experience building web applications using React, JavaScript,
-            Node.js, Express, MongoDB, REST APIs, and database concepts
-            including SQL, relational databases, and NoSQL databases.
+            I&apos;m a Fullstack Web Development student at Nackademin,
+            building web applications across both frontend and backend
+            development with React, Node.js, Express, databases, and REST
+            APIs.
           </p>
 
           <p>
             Alongside my studies, I&apos;ve contributed to a music platform
-            where I&apos;ve worked with testing, feature development, and
-            improving the user experience in a real product environment.
+            in a real product environment, working with testing, feature
+            development, and user experience improvements. That experience
+            has given me insight into collaborative development and the value
+            of building for actual users.
           </p>
 
           <p>
-            I&apos;m currently looking for LIA or junior developer opportunities
-            where I can keep growing, contribute to real products, and learn
-            from experienced developers.
+            I enjoy turning ideas into structured, user-friendly applications
+            and improving them through feedback, testing, and iteration. My
+            goal is to keep developing through practical work in a
+            collaborative team.
           </p>
         </div>
 

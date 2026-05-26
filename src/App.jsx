@@ -20,7 +20,7 @@ function App() {
         <section id="projects" className="projects section">
           <div className="section-heading">
             <p className="section-kicker">Selected work</p>
-            <h2>Projects that show how I build, learn, and solve problems.</h2>
+            <h2>Projects that show how I build products across frontend, backend, and team collaboration.</h2>
             <p>
               A mix of school projects, API work, frontend applications, and fullstack
               practice focused on practical product thinking and clean implementation.
@@ -28,6 +28,10 @@ function App() {
           </div>
 
           <div className="project-list">
+            <div id='project-webshop' className='project-anchor'>
+              <Webshop />
+            </div>
+
             <div id='project-pokedex' className='project-anchor'>
               <Pokemon />
             </div>
@@ -35,11 +39,6 @@ function App() {
             <div id='project-productivity' className='project-anchor'>
               <ProductivityAssistantApp />
             </div>
-
-            <div id='project-webshop' className='project-anchor'>
-              <Webshop />
-            </div>
-            
           </div>
         </section>
       </main>

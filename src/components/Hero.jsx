@@ -69,12 +69,12 @@ const Hero = () => {
     <section className="hero">
       <p className="hero-kicker">Samuel Soumi - Fullstack Developer Student</p>
 
-      <h1>Building practical web applications with React, Node.js and MongoDB.</h1>
+      <h1>Building fullstack web applications with thoughtful interfaces and reliable backend APIs.</h1>
 
       <p className="hero-lead">
-        I am looking for LIA or junior developer opportunities where I can contribute
-        to real products, learn from experienced developers, and keep growing as a
-        fullstack developer.
+        I am looking for a LIA placement or junior developer role where I can contribute
+        to real products, learn from experienced developers, and grow as a fullstack
+        developer.
       </p>
 
       <div className="hero-status-row">
@@ -92,10 +92,10 @@ const Hero = () => {
           <span className="hero-status-dot hero-status-dot-off" aria-hidden="true"></span>
           <div>
             <span className="hero-status-label">Comfort Zone</span>
-            <strong>Disabled manually</strong>
-            <span className="hero-status-meta">STATUS: OFFLINE</span>
-            <span className="hero-status-message hero-status-message-default">Stability sacrificed for progress.</span>
-            <span className="hero-status-message hero-status-message-hover">Growth starts where comfort ends.</span>
+            <strong>Removed from production</strong>
+            <span className="hero-status-meta">STATUS: 404</span>
+            <span className="hero-status-message hero-status-message-default">No fallback configured.</span>
+            <span className="hero-status-message hero-status-message-hover">Learning in progress.</span>
           </div>
         </div>
 
