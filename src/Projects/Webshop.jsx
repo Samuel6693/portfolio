@@ -4,7 +4,7 @@ const Webshop = () => {
   return (
     <ProjectCard
       title="Sole Search"
-      eyebrow="Sneaker drop webshop - Backend/API"
+      eyebrow="Featured backend collaboration"
       summary="A deployed sneaker drop webshop built in a cross-class project where our backend class provided the API and a separate frontend class built the customer-facing store."
       problem="The store needed to support limited sneaker drops where products can be shown as upcoming, saved to a wishlist before release, become available when the drop starts, and disappear or sell out when the drop window ends."
       contribution="Our backend group built the Express and MongoDB API behind the drop-based webshop, including product and variant endpoints, drop status handling, JWT authentication, user profiles, wishlists, stock-aware order creation, admin-protected routes, Server-Sent Events for live product updates, seeded product data, Postman checks, and Vercel deployment configuration. We also coordinated closely with the frontend class through shared standups, Trello, Discord, and API documentation in Google Docs."

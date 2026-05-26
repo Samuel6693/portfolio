@@ -31,6 +31,10 @@ const Sidebar = () => {
                         <span>Projects</span>
                     </a>
                     <div className="sidebar-subnav">
+                        <a href="#project-webshop">
+                            <FaShoppingBag aria-hidden="true" />
+                            <span>Sole Search</span>
+                        </a>
                         <a href="#project-pokedex">
                             <FaGamepad aria-hidden="true" />
                             <span>Pokedex Explorer</span>
@@ -38,10 +42,6 @@ const Sidebar = () => {
                         <a href="#project-productivity">
                             <FaTasks aria-hidden="true" />
                             <span>Productivity Assistant</span>
-                        </a>
-                        <a href="#project-webshop">
-                            <FaShoppingBag aria-hidden="true" />
-                            <span>Sole Search</span>
                         </a>
                     </div>
                 </div>
