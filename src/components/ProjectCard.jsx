@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import './ProjectCard.css';
 
 const ProjectCard = ({
   title,
