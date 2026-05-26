@@ -72,9 +72,9 @@ const Hero = () => {
       <h1>Building practical web applications with React, Node.js and MongoDB.</h1>
 
       <p className="hero-lead">
-        I am looking for LIA or junior developer opportunities where I can contribute
-        to real products, learn from experienced developers, and keep growing as a
-        fullstack developer.
+        I am looking for a LIA placement or junior developer role where I can contribute
+        to real products, learn from experienced developers, and grow as a fullstack
+        developer.
       </p>
 
       <div className="hero-status-row">
