@@ -1,5 +1,40 @@
 import { useState } from 'react';
+import {
+  SiCss,
+  SiExpress,
+  SiJavascript,
+  SiMongodb,
+  SiMongoose,
+  SiNodedotjs,
+  SiPostman,
+  SiReact,
+  SiReactrouter,
+  SiVercel,
+  SiVite,
+} from 'react-icons/si';
+import { FaClock, FaDatabase, FaExchangeAlt, FaKey, FaLock } from 'react-icons/fa';
 import './ProjectCard.css';
+
+const techIcons = {
+  'Node.js': { Icon: SiNodedotjs, color: '#5fa04e' },
+  Express: { Icon: SiExpress, color: '#111827' },
+  MongoDB: { Icon: SiMongodb, color: '#47a248' },
+  Mongoose: { Icon: SiMongoose, color: '#880000' },
+  JWT: { Icon: FaKey, color: '#d63aff' },
+  bcrypt: { Icon: FaLock, color: '#475569' },
+  'Server-Sent Events': { Icon: FaExchangeAlt, color: '#0f766e' },
+  Vercel: { Icon: SiVercel, color: '#111827' },
+  'Vercel Cron': { Icon: FaClock, color: '#111827' },
+  Postman: { Icon: SiPostman, color: '#ff6c37' },
+  React: { Icon: SiReact, color: '#087ea4' },
+  JavaScript: { Icon: SiJavascript, color: '#b7791f' },
+  CSS: { Icon: SiCss, color: '#1572b6' },
+  Vite: { Icon: SiVite, color: '#646cff' },
+  'Fetch API': { Icon: FaExchangeAlt, color: '#0f766e' },
+  PokeAPI: { Icon: FaDatabase, color: '#dc2626' },
+  'React Router': { Icon: SiReactrouter, color: '#ca4245' },
+  localStorage: { Icon: FaDatabase, color: '#334155' },
+};
 
 const ProjectCard = ({
   title,
@@ -77,11 +112,31 @@ const ProjectCard = ({
         </button>
 
         <div className="project-tech">
-          {techStack.map((tech) => (
-            <span key={tech} className="project-tech-pill">
-              {tech}
-            </span>
-          ))}
+          {techStack.map((tech) => {
+            const icon = techIcons[tech];
+
+            if (!icon) {
+              return (
+                <span key={tech} className="project-tech-pill">
+                  {tech}
+                </span>
+              );
+            }
+
+            const { Icon, color } = icon;
+
+            return (
+              <span
+                key={tech}
+                className="project-tech-pill project-tech-icon"
+                style={{ '--tech-color': color }}
+                title={tech}
+                aria-label={tech}
+              >
+                <Icon aria-hidden="true" />
+              </span>
+            );
+          })}
         </div>
         
         {previewUrl ? (
