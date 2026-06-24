@@ -3,6 +3,7 @@ import { Analytics } from '@vercel/analytics/react';
 import Pokemon from './Projects/Pokemon.jsx';
 import ProductivityAssistantApp from './Projects/ProductivityAssistantApp.jsx';
 import Webshop from './Projects/Webshop.jsx';
+import MiniATS from './Projects/MiniATS.jsx';
 import AboutMe from './components/AboutMe.jsx';
 import Hero from './components/Hero.jsx';
 import Contact from './components/Contact.jsx';
@@ -28,6 +29,10 @@ function App() {
           </div>
 
           <div className="project-list">
+            <div id='project-mini-ats' className='project-anchor'>
+              <MiniATS />
+            </div>
+
             <div id='project-webshop' className='project-anchor'>
               <Webshop />
             </div>
