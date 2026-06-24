@@ -1,4 +1,5 @@
 import {
+    FaBriefcase,
     FaCode,
     FaEnvelope,
     FaFileAlt,
@@ -31,6 +32,10 @@ const Sidebar = () => {
                         <span>Projects</span>
                     </a>
                     <div className="sidebar-subnav">
+                        <a href="#project-mini-ats">
+                            <FaBriefcase aria-hidden="true" />
+                            <span>Mini ATS</span>
+                        </a>
                         <a href="#project-webshop">
                             <FaShoppingBag aria-hidden="true" />
                             <span>Sole Search</span>
