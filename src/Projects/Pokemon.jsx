@@ -1,4 +1,7 @@
 import ProjectCard from '../components/ProjectCard.jsx';
+import Home from '../assets/pokemon/Home.png';
+import Search from '../assets/pokemon/Search.png';
+import Details from '../assets/pokemon/Details.png';
 
 const Pokemon = () => {
   return (
@@ -15,12 +18,14 @@ const Pokemon = () => {
         'Separated API layer and custom hook structure for more maintainable frontend code.',
         'In-memory caching for detail requests to make repeat interactions feel faster.',
       ]}
-      
       techStack={['React', 'JavaScript', 'CSS', 'Vite', 'Fetch API', 'PokeAPI']}
       githubUrl="https://github.com/Samuel6693/PokemonApplication"
       demoUrl="https://pokedex-explorer-sandy.vercel.app/"
-      previewUrl="https://pokedex-explorer-sandy.vercel.app/"
-      previewTitle="Pokedex Explorer Live Preview"
+      screenshots={[
+        { src: Home, alt: 'Pokedex Explorer home view' },
+        { src: Search, alt: 'Pokedex Explorer search view' },
+        { src: Details, alt: 'Pokedex Explorer detail view' },
+      ]}
       featured
     />
   );
