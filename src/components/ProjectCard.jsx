@@ -46,14 +46,14 @@ const ProjectCard = ({
   repoLinks = [],
   demoUrl,
   demoLabel = 'Live Demo',
-  previewUrl,
-  previewTitle,
   eyebrow,
   summary,
   highlights,
+  screenshots = [],
   featured = false,
 }) => {
   const [isExpanded, setIsExpanded] = useState(false);
+  const [activeScreenshot, setActiveScreenshot] = useState(0);
 
   return (
     <>
@@ -139,16 +139,29 @@ const ProjectCard = ({
           })}
         </div>
         
-        {previewUrl ? (
-          <div className='project-preview'>
-            <iframe
-              src={previewUrl}
-              title={previewTitle || `${title} live preview`}
-              className='project-preview-frame'
-              loading='lazy'
+        {screenshots.length > 0 ? (
+          <div className="project-screenshots">
+            <img
+              src={screenshots[activeScreenshot].src}
+              alt={screenshots[activeScreenshot].alt}
+              className="project-screenshot-main"
             />
+            {screenshots.length > 1 ? (
+              <div className="project-screenshot-thumbs">
+                {screenshots.map((s, i) => (
+                  <button
+                    key={s.src}
+                    type="button"
+                    className={`project-screenshot-thumb${i === activeScreenshot ? ' is-active' : ''}`}
+                    onClick={() => setActiveScreenshot(i)}
+                  >
+                    <img src={s.src} alt={s.alt} />
+                  </button>
+                ))}
+              </div>
+            ) : null}
           </div>
-        ): null}
+        ) : null}
       </article>
     </>
   );
