@@ -1,4 +1,10 @@
 import ProjectCard from '../components/ProjectCard.jsx';
+import LogIn from '../assets/mini-ats/1. Log in.png';
+import Dashboard from '../assets/mini-ats/2. Dashboard.png';
+import Jobs from '../assets/mini-ats/3. Jobs.png';
+import Candidates from '../assets/mini-ats/4. Candidates.png';
+import Pipeline from '../assets/mini-ats/5. Pipeline.png';
+import Admin from '../assets/mini-ats/6. Admin.png';
 
 const MiniATS = () => {
   return (
@@ -18,8 +24,14 @@ const MiniATS = () => {
       techStack={['React', 'Vite', 'React Router', 'Supabase', 'PostgreSQL', 'Supabase Storage', 'Vercel', 'Vercel Serverless Functions', 'Gemini API', 'Vercel Analytics']}
       githubUrl="https://github.com/Samuel6693/min-ATS"
       demoUrl="https://miniats-rho.vercel.app"
-      previewUrl="https://miniats-rho.vercel.app"
-      previewTitle="Mini ATS Live Preview"
+      screenshots={[
+        { src: LogIn, alt: 'Mini ATS log in view' },
+        { src: Dashboard, alt: 'Mini ATS dashboard view' },
+        { src: Jobs, alt: 'Mini ATS jobs view' },
+        { src: Candidates, alt: 'Mini ATS candidates view' },
+        { src: Pipeline, alt: 'Mini ATS pipeline view' },
+        { src: Admin, alt: 'Mini ATS admin view' },
+      ]}
       featured
     />
   );
