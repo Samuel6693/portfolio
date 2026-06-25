@@ -1,3 +1,4 @@
+import profilePic from '../assets/My profile picture.png';
 import {
   SiCss,
   SiExpress,
@@ -67,15 +68,20 @@ const skills = [
 const Hero = () => {
   return (
     <section className="hero">
-      <p className="hero-kicker">Samuel Soumi - Fullstack Developer Student</p>
-
-      <h1>Building fullstack web applications with thoughtful interfaces and reliable backend APIs.</h1>
-
-      <p className="hero-lead">
-        I am looking for a LIA placement or junior developer role where I can contribute
-        to real products, learn from experienced developers, and grow as a fullstack
-        developer.
-      </p>
+      <div className="hero-intro">
+        <div className="hero-intro-text">
+          <p className="hero-kicker">Samuel Soumi - Fullstack Developer Student</p>
+          <h1>Building fullstack web applications with thoughtful interfaces and reliable backend APIs.</h1>
+          <p className="hero-lead">
+            I am looking for a LIA placement or junior developer role where I can contribute
+            to real products, learn from experienced developers, and grow as a fullstack
+            developer.
+          </p>
+        </div>
+        <div className="hero-intro-photo">
+          <img src={profilePic} alt="Samuel Soumi" className="hero-profile-pic" />
+        </div>
+      </div>
 
       <div className="hero-status-row">
         <div className="hero-status-card">
