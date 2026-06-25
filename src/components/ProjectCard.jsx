@@ -46,29 +46,37 @@ const ProjectCard = ({
   repoLinks = [],
   demoUrl,
   demoLabel = 'Live Demo',
-  previewUrl,
-  previewTitle,
   eyebrow,
   summary,
   highlights,
+  screenshots = [],
   featured = false,
 }) => {
   const [isExpanded, setIsExpanded] = useState(false);
+  const [activeScreenshot, setActiveScreenshot] = useState(0);
+
+  const hasScreenshots = screenshots.length > 0;
 
   return (
-    <>
-      <article className={`project-card${featured ? ' project-card-featured' : ''}`}>
+    <article
+      className={[
+        'project-card',
+        featured ? 'project-card-featured' : '',
+        hasScreenshots ? 'has-screenshots' : '',
+      ].filter(Boolean).join(' ')}
+    >
+      <div className="project-card-left">
         <div className="project-card-header">
           <div>
-            {eyebrow ? <p className="project-card-eyebrow">{eyebrow}</p> : null}
+            {eyebrow && <p className="project-card-eyebrow">{eyebrow}</p>}
             <h3>{title}</h3>
           </div>
           <div className="project-links">
-            {githubUrl ? (
+            {githubUrl && (
               <a className="project-link project-link-code" href={githubUrl} target="_blank" rel="noopener noreferrer">
                 {githubLabel}
               </a>
-            ) : null}
+            )}
             {repoLinks.map((link) => (
               <a className="project-link project-link-code" key={link.href} href={link.href} target="_blank" rel="noopener noreferrer">
                 {link.label}
@@ -85,20 +93,12 @@ const ProjectCard = ({
         </div>
 
         <div className={`project-card-details${isExpanded ? ' is-expanded' : ''}`}>
-          {summary ? <p className="project-card-summary">{summary}</p> : null}
-
-          <p>
-            <strong>Problem:</strong> {problem}
-          </p>
-          <p>
-            <strong>What I built:</strong> {contribution}
-          </p>
-
+          {summary && <p className="project-card-summary">{summary}</p>}
+          <p><strong>Problem:</strong> {problem}</p>
+          <p><strong>What I built:</strong> {contribution}</p>
           {highlights?.length ? (
             <ul className="project-highlights">
-              {highlights.map((highlight) => (
-                <li key={highlight}>{highlight}</li>
-              ))}
+              {highlights.map((h) => <li key={h}>{h}</li>)}
             </ul>
           ) : null}
         </div>
@@ -114,17 +114,8 @@ const ProjectCard = ({
         <div className="project-tech">
           {techStack.map((tech) => {
             const icon = techIcons[tech];
-
-            if (!icon) {
-              return (
-                <span key={tech} className="project-tech-pill">
-                  {tech}
-                </span>
-              );
-            }
-
+            if (!icon) return <span key={tech} className="project-tech-pill">{tech}</span>;
             const { Icon, color } = icon;
-
             return (
               <span
                 key={tech}
@@ -138,19 +129,32 @@ const ProjectCard = ({
             );
           })}
         </div>
-        
-        {previewUrl ? (
-          <div className='project-preview'>
-            <iframe
-              src={previewUrl}
-              title={previewTitle || `${title} live preview`}
-              className='project-preview-frame'
-              loading='lazy'
-            />
-          </div>
-        ): null}
-      </article>
-    </>
+      </div>
+
+      {hasScreenshots && (
+        <div className="project-card-right">
+          <img
+            src={screenshots[activeScreenshot].src}
+            alt={screenshots[activeScreenshot].alt}
+            className="project-screenshot-main"
+          />
+          {screenshots.length > 1 && (
+            <div className="project-screenshot-thumbs">
+              {screenshots.map((s, i) => (
+                <button
+                  key={s.src}
+                  type="button"
+                  className={`project-screenshot-thumb${i === activeScreenshot ? ' is-active' : ''}`}
+                  onClick={() => setActiveScreenshot(i)}
+                >
+                  <img src={s.src} alt={s.alt} />
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+      )}
+    </article>
   );
 };
 

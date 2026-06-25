@@ -1,4 +1,8 @@
 import ProjectCard from '../components/ProjectCard.jsx';
+import Dashboard from '../assets/productivity/dashboard.png';
+import Tasks from '../assets/productivity/tasks.png';
+import Habits from '../assets/productivity/habits.png';
+import Events from '../assets/productivity/events.png';
 
 const ProductivityAssistantApp = () => {
   return (
@@ -18,8 +22,12 @@ const ProductivityAssistantApp = () => {
       techStack={['React', 'JavaScript', 'CSS', 'Vite', 'React Router', 'localStorage']}
       githubUrl="https://github.com/Samuel6693/productivity-assistant-portfolio"
       demoUrl="https://productivity-assistant-portfolio.vercel.app/"
-      previewUrl="https://productivity-assistant-portfolio.vercel.app/"
-      previewTitle="Productivity Assistant Live Preview"
+      screenshots={[
+        { src: Dashboard, alt: 'Productivity Assistant dashboard view' },
+        { src: Tasks, alt: 'Productivity Assistant tasks view' },
+        { src: Habits, alt: 'Productivity Assistant habits view' },
+        { src: Events, alt: 'Productivity Assistant events view' },
+      ]}
       featured
     />
   );
